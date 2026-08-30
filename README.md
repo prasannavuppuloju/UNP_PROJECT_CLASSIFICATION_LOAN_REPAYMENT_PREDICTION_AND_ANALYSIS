@@ -1,1 +1,6 @@
-# UNP_PROJECT_CLASSIFICATION_LOAN_REPAYMENT_PREDICTION_AND_ANALYSIS_CLASSIFICATION
+I did this project in collaboration with UNP, where I created a Loan Repayment Prediction and Analysis project using Python and Classification Machine Learning to understand customer repayment patterns and predict whether a loan will be repaid or not. The project analyzes important variables such as customer demographics, income, credit score, loan details, employment status, and credit history.The project includes data preprocessing, handling missing values and duplicates, outlier detection, feature transformation, dummy encoding, and Exploratory Data Analysis. The target variable used was loan_paid_back, which indicates whether the customer repaid the loan or not.Different Classification Machine Learning algorithms, including Logistic Regression, Decision Tree Classifier, and Random Forest Classifier, were applied to predict loan repayment outcomes. The models were evaluated using different train-test split ratios.The models were compared using Accuracy, Precision, Recall, F1-Score, and Confusion Matrix. Overall, this project helps in understanding loan repayment patterns, identifying credit risk, predicting repayment outcomes, and supporting better data-driven lending decisions.
+
+
+PROJECT PDF FILE : https://drive.google.com/file/d/1g3oCcQSwFQfHdXMRRU7lJ8xlkdNF0yHL/view?usp=sharing
+
+PROJECT COLAB FILE :https://colab.research.google.com/drive/1NUuoixbvKt19CvvNKCNmzsyFbLV55yPZ?usp=sharing
