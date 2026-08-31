@@ -3,4 +3,4 @@ I did this project in collaboration with UNP, where I created a Loan Repayment P
 
 PROJECT PDF FILE : https://drive.google.com/file/d/1g3oCcQSwFQfHdXMRRU7lJ8xlkdNF0yHL/view?usp=sharing
 
-PROJECT COLAB FILE :https://colab.research.google.com/drive/1NUuoixbvKt19CvvNKCNmzsyFbLV55yPZ?usp=sharing
+PROJECT COLAB FILE :https://colab.research.google.com/drive/1HbmfRoSw4FPvfiyN1qYilpV4dZ7DlHNq?usp=sharing
